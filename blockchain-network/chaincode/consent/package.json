@@ -1,0 +1,8 @@
+{
+  "name": "consent-contract",
+  "version": "1.0.0",
+  "main": "contract.js",
+  "dependencies": {
+    "fabric-contract-api": "^2.4.11"
+  }
+}

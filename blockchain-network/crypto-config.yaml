@@ -1,0 +1,15 @@
+# blockchain-network/crypto-config.yaml
+OrdererOrgs:
+  - Name: OrdererOrg
+    Domain: example.com
+    Specs:
+      - Hostname: orderer
+
+PeerOrgs:
+  - Name: MedVaultOrg
+    Domain: medvault.example.com
+    EnableNodeOUs: true
+    Template:
+      Count: 1
+    Users:
+      Count: 1
